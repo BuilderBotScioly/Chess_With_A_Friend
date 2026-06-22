@@ -1,0 +1,9 @@
+{
+  "name": "Castle Ledger",
+  "short_name": "Castle Ledger",
+  "description": "Track chess profiles, wins, rivals, and physical-board results in a mobile-friendly app.",
+  "display": "standalone",
+  "background_color": "#f4ead8",
+  "theme_color": "#b46a2f",
+  "start_url": "./"
+}
